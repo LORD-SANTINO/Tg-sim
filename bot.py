@@ -66,7 +66,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 def main():
     # Replace YOUR_BOT_TOKEN with your Telegram bot token
-    application = ApplicationBuilder().token("YOUR_BOT_TOKEN").build()
+    application = ApplicationBuilder().token("8418877363:AAHn9-k071ei87vxI4dpbhD8hOPcey_q6Ko").build()
 
     application.add_handler(CommandHandler("start", start))
 
